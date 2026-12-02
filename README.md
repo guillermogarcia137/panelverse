@@ -71,3 +71,5 @@ El código incluye comentarios en español para aprender cómo se conectan funci
 | `src/web-reader.js` / `src/web-bridge.user.js` | Contenedor y comunicación con webs compatibles |
 
 Detalles: [series y Drive](SERIES-FILES.md), [lector](READER.md), [lectura web](WEB-READING.md), [sincronización](SYNC.md) y [cuentas](ACCOUNTS.md). Las licencias de ZIP/UnRAR se conservan junto a los recursos generados en el build.
+
+La cabecera y el favicon utilizan el emblema compartido con GGP BD, basado en el recurso de Icons8 [icons8-rebel-480.png](https://guillermogarcia137.github.io/img/icons8-rebel-480.png). La cabecera adopta el acento del tema; la copia local conserva los bytes de la imagen original.
