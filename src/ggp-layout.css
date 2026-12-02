@@ -64,3 +64,34 @@ main footer .footer-links a:hover,main footer .footer-links .text-button:hover{c
 @media(max-width:1000px){.ggp-header-inner{flex-wrap:wrap;min-height:60px;padding-top:8px}.ggp-header #navigation{order:3;flex:1 0 100%;width:100%;justify-content:flex-start}.ggp-header .nav-item{min-height:40px}.ggp-header .top-actions{margin-left:auto}}
 @media(max-width:700px){.ggp-header-inner{padding:8px 16px 0}.ggp-header .brand{font-size:20px}.ggp-header .brand-icon{width:28px;height:28px}.ggp-header #backup-button{font-size:11px;padding:6px}.ggp-header .theme-button{padding:7px}.ggp-header .theme-button>span{display:none}.ggp-header .account-trigger{padding:8px}.ggp-header .top-actions{gap:4px}.ggp-header #navigation{gap:18px}.ggp-header .nav-item{font-size:13px}.ggp-header .nav-item b{font-size:10px}body>main{padding:0 16px 20px}main .intro,main #reading-library{padding-top:24px}main .section-heading{align-items:flex-start;flex-wrap:wrap}main .section-heading .tools{width:100%;justify-content:flex-start}main .search{flex:1}main .grid,main .reading-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}main .reader-heading{flex-wrap:wrap;gap:12px}main .drive-panel,main .reader-resume,main .resume-card{flex-wrap:wrap;gap:12px}main .card-actions{flex-direction:row;align-items:center}main footer .footer-links{justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* La biblioteca ocupa el espacio principal; la cabecera solo cambia de sección. */
+.ggp-header .section-nav{display:flex;align-self:stretch;gap:26px;margin-left:20px}
+.ggp-header .top-actions{gap:12px}
+.ggp-header .account-trigger,.ggp-header .theme-button{background:transparent;border-color:transparent}
+.ggp-header .account-trigger:hover,.ggp-header .theme-button:hover{background:var(--surface);border-color:var(--line)}
+.ggp-header .theme-button>span{display:block;font:500 13px var(--ui)}
+main .intro{padding:42px 0 24px}
+main .intro h1{font-size:clamp(34px,4vw,48px)}
+.library-toolbar{margin:0 0 24px}
+.library-toolbar #navigation{display:flex;align-items:center;gap:24px;overflow:auto;scrollbar-width:thin;border-bottom:1px solid var(--line);margin:0}
+:root[data-theme] .library-toolbar .nav-item,.library-toolbar .nav-item{display:flex;align-items:center;gap:8px;flex:0 0 auto;min-height:44px;width:auto;margin:0;padding:0 1px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--muted);box-shadow:none;font:500 14px var(--ui);white-space:nowrap}
+:root[data-theme] .library-toolbar .nav-item.active,.library-toolbar .nav-item.active{color:var(--text);border-bottom-color:var(--blue);background:transparent;box-shadow:none}
+:root[data-theme] .library-toolbar .nav-item b,.library-toolbar .nav-item b{display:inline;background:transparent;color:var(--muted);margin:0;padding:0;font:12px var(--ui)}
+.library-toolbar .section-heading{margin:20px 0 0}
+.library-toolbar .library-heading h2{font-size:20px}
+main .grid,main .reading-grid{grid-template-columns:repeat(auto-fill,minmax(min(185px,42%),1fr));gap:32px 22px}
+main .cover,main .reader-cover{border-radius:5px}
+main .card-info h3{margin:3px 0 5px}
+main .card-actions{border-top:0;padding-top:0}
+main .progress{height:3px;margin:12px 0 10px}
+main .resume-card{padding:20px 0;gap:20px}
+main .resume-card .mini{width:80px}
+main .resume-card .eyebrow{font:500 12px var(--ui);letter-spacing:0;margin:0 0 5px}
+main .resume-card h2{font-size:23px}
+main .resume-card p:last-child{font-size:13px}
+main .resume-card>a{margin-left:auto}
+main #resume:empty{display:none}
+@media(min-width:1200px){main .grid,main .reading-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:1000px){.ggp-header-inner{flex-wrap:nowrap;padding-top:0;min-height:64px}.ggp-header .section-nav{margin-left:8px;gap:18px}}
+@media(max-width:700px){.ggp-header-inner{flex-wrap:wrap;padding:10px 16px 0;gap:6px}.ggp-header .section-nav{order:3;flex:1 0 100%;margin:0;gap:24px}.ggp-header .section-nav .nav-item{min-height:40px}.ggp-header .top-actions{gap:4px}.ggp-header .theme-button>span{display:none}main .intro{padding:26px 0 18px}.library-toolbar #navigation{gap:20px}.library-toolbar .nav-item{font-size:13px}.library-toolbar .section-heading{gap:12px;margin:14px 0 0}.library-toolbar .library-heading{width:100%}main .grid,main .reading-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}main .resume-card .mini{width:60px}main .resume-card>a{width:auto;margin-left:auto}}
