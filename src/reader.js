@@ -72,10 +72,14 @@ function viewReader(show = true) {
   for (const selector of [".intro", "#resume", "#library"])
     $(selector).hidden = show;
   $("#reader-nav").classList.toggle("active", show);
+  $("#library-nav").classList.toggle("active", !show);
+  for (const [id, active] of [["reader-nav", show], ["library-nav", !show]]) {
+    const button = $("#" + id);
+    if (active) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+  }
+  // Los filtros permanecen seleccionados al alternar biblioteca y lector.
   if (show) {
-    document
-      .querySelectorAll("[data-filter]")
-      .forEach((el) => el.classList.remove("active"));
     location.hash = "reading";
   } else if (location.hash === "#reading")
     history.replaceState(null, "", location.pathname + location.search);
@@ -712,6 +716,7 @@ export function initializeReader(options = {}) {
     if (next) openBook(next).catch(fail);
   };
   $("#reader-nav").addEventListener("click", () => viewReader());
+  $("#library-nav").addEventListener("click", () => viewReader(false));
   $("#navigation").addEventListener("click", (event) => {
     if (event.target.closest("[data-filter]")) viewReader(false);
   });
