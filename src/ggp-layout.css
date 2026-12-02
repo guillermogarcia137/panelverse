@@ -95,3 +95,8 @@ main #resume:empty{display:none}
 @media(min-width:1200px){main .grid,main .reading-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:1000px){.ggp-header-inner{flex-wrap:nowrap;padding-top:0;min-height:64px}.ggp-header .section-nav{margin-left:8px;gap:18px}}
 @media(max-width:700px){.ggp-header-inner{flex-wrap:wrap;padding:10px 16px 0;gap:6px}.ggp-header .section-nav{order:3;flex:1 0 100%;margin:0;gap:24px}.ggp-header .section-nav .nav-item{min-height:40px}.ggp-header .top-actions{gap:4px}.ggp-header .theme-button>span{display:none}main .intro{padding:26px 0 18px}.library-toolbar #navigation{gap:20px}.library-toolbar .nav-item{font-size:13px}.library-toolbar .section-heading{gap:12px;margin:14px 0 0}.library-toolbar .library-heading{width:100%}main .grid,main .reading-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}main .resume-card .mini{width:60px}main .resume-card>a{width:auto;margin-left:auto}}
+
+/* Icono de Icons8: https://guillermogarcia137.github.io/img/icons8-rebel-480.png. La máscara conserva la silueta y adopta el acento de cada tema. */
+:root[data-theme] .ggp-header .brand-icon.ggp-emblem,.ggp-header .brand-icon.ggp-emblem{display:block;width:37px;height:37px;border:0;border-radius:0;background:var(--blue);-webkit-mask:url('../assets/ggp-icon.svg') center / contain no-repeat;mask:url('../assets/ggp-icon.svg') center / contain no-repeat;flex-shrink:0}
+.ggp-header .ggp-emblem::after{display:none}
+@media(max-width:700px){:root[data-theme] .ggp-header .brand-icon.ggp-emblem,.ggp-header .brand-icon.ggp-emblem{width:28px;height:28px}}
