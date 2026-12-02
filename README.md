@@ -32,7 +32,7 @@ El lector independiente permanece en su sección. Desvincular una carpeta conser
 
 ## Diseño
 
-Interfaz basada en la composición de GGP BD: navegación horizontal, Space Grotesk, portadas sin cajas decorativas, controles compactos y enlaces en el pie. Se mantienen los temas existentes y las funciones de lector, cuenta y sincronización. `src/ggp-layout.css` contiene los ajustes comunes; el lector a pantalla completa conserva su estructura. La fuente utiliza fallback local sin conexión.
+Interfaz basada en la composición de GGP BD: navegación horizontal Biblioteca/Lector, filtros junto al catálogo, Space Grotesk, portadas más grandes sin cajas decorativas, controles compactos y enlaces en el pie. Los filtros se mantienen al pasar al lector. Se mantienen los temas existentes y las funciones de lector, cuenta y sincronización. `src/ggp-layout.css` contiene los ajustes comunes; el lector a pantalla completa conserva su estructura. La fuente utiliza fallback local sin conexión.
 
 ## Desarrollo
 
