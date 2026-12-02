@@ -30,6 +30,10 @@ El lector independiente permanece en su sección. Desvincular una carpeta conser
 - El progreso automático en otra web necesita el puente y un lector compatible. Instalar PanelVerse como PWA no elimina ese requisito. No hay una aplicación nativa publicada ni navegación guiada de viñetas.
 - Apple sigue sin configurar. El lector admite imágenes dentro de CBZ/CBR, sin cifrado ni RAR multivolumen; no abre PDF.
 
+## Diseño
+
+Interfaz basada en la composición de GGP BD: navegación horizontal, Space Grotesk, portadas sin cajas decorativas, controles compactos y enlaces en el pie. Se mantienen los temas existentes y las funciones de lector, cuenta y sincronización. `src/ggp-layout.css` contiene los ajustes comunes; el lector a pantalla completa conserva su estructura. La fuente utiliza fallback local sin conexión.
+
 ## Desarrollo
 
 Node.js 22 o posterior:
