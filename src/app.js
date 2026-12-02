@@ -125,7 +125,7 @@ function render() {
     $("#sort").value,
   );
   $("#library-title").innerHTML =
-    `${filter === "all" ? "Mi biblioteca" : { reading: "En lectura", pending: "Próximas historias", finished: "Historias terminadas" }[filter]} <span>${list.length}</span>`;
+    `${filter === "all" ? "Series" : { reading: "Leyendo", pending: "Pendientes", finished: "Terminadas" }[filter]} <span>${list.length}</span>`;
   $("#grid").innerHTML = list.length
     ? list
         .map(
